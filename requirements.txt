@@ -1,0 +1,6 @@
+streamlit
+pymongo
+toml
+pypdf
+google-generativeai
+dnspython
